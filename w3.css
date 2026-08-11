@@ -1,0 +1,115 @@
+/* ===================================================
+   TEMA VETERINARIA: VERDE BOSQUE Y MENTA (ESTILO CÁLIDO)
+   =================================================== */
+
+body, html {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+  background-color: #f0f7f4 !important; /* Fondo verde suave/claro */
+  color: #1c3a27 !important;           /* Texto verde oscuro lectura */
+}
+
+/* Sidebar Estilo Naturaleza */
+.w3-sidebar {
+  width: 260px !important;
+  background-color: #0f5132 !important; /* Verde bosque oscuro */
+  border-right: 3px solid #198754 !important;
+  position: fixed !important;
+  z-index: 3 !important;
+}
+
+.w3-sidebar, .w3-sidebar a {
+  color: #ffffff !important;
+}
+
+.w3-main {
+  margin-left: 260px !important;
+}
+
+@media (max-width: 992px) {
+  .w3-main { margin-left: 0 !important; }
+  .w3-sidebar { display: none !important; }
+}
+
+/* Menú Navegación Sidebar */
+.w3-bar-block .w3-bar-item {
+  color: #d1e7dd !important;
+  border-radius: 20px !important; /* Bordes redondeados tipo píldora */
+  margin: 6px 14px !important;
+  width: auto !important;
+  font-weight: 500 !important;
+  transition: all 0.25s ease !important;
+}
+
+.w3-bar-block .w3-bar-item:hover {
+  background-color: #198754 !important;
+  color: #ffffff !important;
+  padding-left: 20px !important; /* Efecto de desplazamiento al pasar el mouse */
+}
+
+/* Tarjetas Principales estilo Clínica */
+.w3-card-clean {
+  background-color: #ffffff !important;
+  border: 1px solid #c3e6cb !important;
+  border-radius: 16px !important;
+  box-shadow: 0 4px 12px rgba(15, 81, 50, 0.08) !important;
+  overflow: hidden !important;
+}
+
+.w3-card-header {
+  background-color: #e8f5e9 !important; /* Fondo verde menta muy suave */
+  border-bottom: 2px solid #a3e0b5 !important;
+  padding: 18px 24px !important;
+  color: #0f5132 !important;
+}
+
+/* Inputs de Formulario */
+.w3-input-clean {
+  width: 100% !important;
+  background-color: #ffffff !important;
+  border: 2px solid #a3e0b5 !important;
+  border-radius: 10px !important;
+  color: #1c3a27 !important;
+  padding: 11px 15px !important;
+  outline: none !important;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.w3-input-clean:focus {
+  background-color: #ffffff !important;
+  border-color: #198754 !important;
+  box-shadow: 0 0 0 3px rgba(25, 135, 84, 0.2) !important;
+}
+
+/* Botón Principal (Verde Esmeralda) */
+.w3-btn-clean {
+  background-color: #198754 !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 25px !important; /* Estilo píldora */
+  padding: 11px 24px !important;
+  font-weight: 700 !important;
+  cursor: pointer !important;
+  box-shadow: 0 2px 6px rgba(25, 135, 84, 0.3) !important;
+  transition: all 0.2s ease !important;
+}
+
+.w3-btn-clean:hover {
+  background-color: #146c43 !important;
+  transform: translateY(-1px) !important;
+}
+
+/* Botón Secundario (Estilo Cálido / Terracota Suave) */
+.w3-btn-secondary {
+  background-color: #fff3cd !important;
+  color: #664d03 !important;
+  border: 1px solid #ffecb5 !important;
+  border-radius: 25px !important;
+  padding: 11px 24px !important;
+  font-weight: 700 !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+}
+
+.w3-btn-secondary:hover {
+  background-color: #ffe69c !important;
+}
